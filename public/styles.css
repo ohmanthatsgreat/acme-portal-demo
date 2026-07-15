@@ -2,3 +2,4 @@ body { font-family: system-ui, sans-serif; margin: 0; color: #1d1d1f; }
 main { max-width: 640px; margin: 4rem auto; padding: 0 1.5rem; }
 h1 { letter-spacing: -0.02em; }
 li { margin: 0.4rem 0; }
+footer { max-width: 640px; margin: 4rem auto; padding: 0 1.5rem; color: #6e6e73; font-size: 0.875rem; }
